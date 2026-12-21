@@ -1,25 +1,25 @@
 ---
-# https://vitepress.dev/reference/default-theme-home-page
 layout: home
 
 hero:
   name: "Easydict"
-  text: "Easy to look up words or translate text"
-  tagline: My great project tagline
+  text: "轻松查词与翻译"
+  tagline: 简洁易用的 macOS 词典与翻译应用，支持输入翻译、划词翻译、截图 OCR、朗读和多种 AI 服务。
   actions:
     - theme: brand
-      text: Markdown Examples
-      link: /markdown-examples
+      text: 快速上手
+      link: /zh/guide/installation
     - theme: alt
-      text: API Examples
-      link: /api-examples
+      text: 服务总览
+      link: /zh/guide/services
 
 features:
-  - title: Feature A
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature B
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature C
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+  - title: 划词翻译
+    details: 选中文本后自动显示查询图标，悬停或按快捷键即可查询。
+  - title: 截图 OCR
+    details: 支持截图翻译和静默截图 OCR，识别图片中的文字并翻译。
+  - title: 多种服务
+    details: 支持 Apple 词典、DeepL、Google、有道、OpenAI、Claude、Ollama 等 20 多种词典、翻译与 AI 服务。
+  - title: 朗读
+    details: 支持 Apple、有道、百度、Bing、Google 等多种 TTS 服务。
 ---
-

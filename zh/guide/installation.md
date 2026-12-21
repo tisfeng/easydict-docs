@@ -1,6 +1,6 @@
 # 安装
 
-你可以使用下面两种方式之一安装。支持系统 macOS 11.0+
+你可以使用下面两种方式之一安装。支持 macOS 13.0 及以上；macOS 11/12 请使用 [2.7.2](https://github.com/tisfeng/Easydict/releases/tag/2.7.2)。
 
 ### 1. 手动下载安装
 

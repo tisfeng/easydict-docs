@@ -22,20 +22,14 @@ const en = defineConfig({
               { text: 'OCR', link: 'ocr' },
               { text: 'TTS', link: 'tts' },
               { text: 'Services', link: 'services' },
-              { text: 'How-to-use-macOS-system-dictionary', link: 'How-to-use-macOS-system-dictionary'},
-              { text: 'How-to-use-macOS-system-translation', link: 'How-to-use-macOS-system-translation'},
-            ]
-          }, {
-            text: 'Features',
-            items: [
-              { text: 'FeatureA', link: 'ocr' },
-              { text: 'FeatureB', link: 'ocr' },
+              { text: 'Language Detection', link: 'detection' },
+              { text: 'How to use macOS system dictionary', link: 'How-to-use-macOS-system-dictionary'},
+              { text: 'How to use macOS system translation', link: 'How-to-use-macOS-system-translation'},
             ]
           }, {
             text: 'FAQ',
             items: [
-              { text: 'QuestionA', link: 'faq' },
-              { text: 'QuestionB', link: 'faq' },
+              { text: 'Frequently Asked Questions', link: 'faq' },
             ]
           }
         ]
@@ -43,7 +37,7 @@ const en = defineConfig({
     },
 
     editLink: {
-      pattern: 'https://github.com/yangg/easydictdoc/edit/main/docs/:path',
+      pattern: 'https://github.com/tisfeng/easydict-docs/edit/main/:path',
       text: 'Edit this page on GitHub'
     },
   }
